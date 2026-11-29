@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Artificial Intelligence Practicals
 
 A collection of 12 Artificial Intelligence lab practicals implemented using Python. This repository covers AI agents, search algorithms, problem-solving techniques, machine learning models, logical reasoning, and intelligent applications.
@@ -102,3 +103,6 @@ Marwadi University
 ---
 
 ⭐ If you find this repository useful, consider giving it a star!
+=======
+# AI-Practicals
+>>>>>>> 7c82e678d854cb277118aa8f65a44d38b281a4db
